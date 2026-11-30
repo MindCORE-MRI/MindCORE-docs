@@ -15,7 +15,7 @@ If you use Scanbuddy in your research, please include a citation to the followin
 
 Asay et al., (2025). Scanbuddy: fMRI motion plotting and SNR estimation at scan acquisition. Journal of Open Source Software, 10(113), 8119, `https://doi.org/10.21105/joss.08119 <https://doi.org/10.21105/joss.08119>`_
 
-Usage
+Procedure
 ---------
 **Prior to scanning**: 
 
@@ -38,5 +38,5 @@ The Scanbuddy software is installed on a dedicated Linux computer next to the MR
 * If Scanbuddy is running and the plugin is configured properly, you should see real-time plots and statistics for motoion during your fMRI scans. Unfortunately, this is not possible for other types of scans (such as structural or diffussion scans). 
 
 .. Note::
-	Scanbuddy is compatible with multi-band and multi-echo scans, however it is not compatible with other research protocols such as 3D-EPI or MREG. 
+	Scanbuddy is compatible with multi-band and multi-echo scans. It is also compatible with 3D-EPI scans but motion metrics are not displayed until all volumes are reconstructed at the end of the scan sequence. It is not compatible with MREG protocols. 
 

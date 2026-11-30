@@ -1,4 +1,4 @@
-MRI: Orthanc DICOM Server — Startup Guide
+MRI: Orthanc DICOM Server - Startup Guide
 =====================================
 
 .. Note::
@@ -8,10 +8,7 @@ MRI: Orthanc DICOM Server — Startup Guide
 Overview
 ---------------
 
-This document describes how to start and verify the Orthanc DICOM server
-running on the MRI Research Center Mac Mini. Orthanc uses a PostgreSQL
-database backend for the DICOM index, with DICOM files stored on the
-connected G-RAID drive.
+This document describes how to start and verify the Orthanc DICOM server running on the MRI Research Center Mac Mini. Orthanc uses a PostgreSQL database backend for the DICOM index, with DICOM files stored on the connected G-RAID drive.
 
 .. list-table:: System Architecture
    :widths: 40 60
@@ -78,9 +75,7 @@ Step 2: Verify the G-RAID is Mounted
 
    ls /Volumes/G-RAID/Orthanc/OrthancStorage
 
-You should see Orthanc's hash-based folder structure. If the command
-returns ``No such file or directory``, the RAID is not mounted — check
-the physical connection and remount via Finder before proceeding.
+You should see Orthanc's hash-based folder structure. If the command returns ``No such file or directory``, the RAID is not mounted. Check the physical connection and remount via Finder before proceeding.
 
 Step 3: Start Orthanc
 ----------------------
@@ -91,8 +86,7 @@ Double-click **startOrthanc.command** in ``/Volumes/G-RAID/Orthanc`` in Finder, 
 
    /Volumes/G-RAID/Orthanc/startOrthanc.command
 
-Orthanc will print startup messages to the terminal. Wait for this final
-line before using the system:
+Orthanc will print startup messages to the terminal. Wait for this final line before using the system:
 
 .. code-block:: text
 
@@ -134,8 +128,7 @@ To confirm PostgreSQL is active as the database backend, navigate to:
 
    http://localhost:8042/system
 
-Look for ``"DatabaseBackendPlugin": "postgresql-index"`` in the JSON
-response.
+Look for ``"DatabaseBackendPlugin": "postgresql-index"`` in the JSON response.
 
 Step 5: Stopping Orthanc
 --------------------------
@@ -147,8 +140,7 @@ Press **Ctrl+C** in the terminal window running ``startOrthanc.command``.
    Do not force-quit the terminal window without stopping Orthanc first
    — this can leave the database in an inconsistent state.
 
-PostgreSQL does **not** need to be stopped manually — it will stop
-automatically when mriuser logs out.
+PostgreSQL does **not** need to be stopped manually — it will stop automatically when mriuser logs out.
 
 Troubleshooting
 ----------------
@@ -156,8 +148,7 @@ Troubleshooting
 Orthanc fails to start — storage path not found
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The G-RAID is not mounted. Check the physical connection, wait for it
-to mount in Finder, then try starting Orthanc again.
+The G-RAID is not mounted. Check the physical connection, wait for it to mount in Finder, then try starting Orthanc again.
 
 Orthanc fails to start — PostgreSQL connection error
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -173,9 +164,7 @@ Then retry starting Orthanc.
 Web UI not accessible at localhost:8042
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Check that the ``startOrthanc.command`` terminal shows
-``Orthanc has started``. If Orthanc is running but the UI is
-unreachable, check for firewall settings blocking port 8042.
+Check that the ``startOrthanc.command`` terminal shows ``Orthanc has started``. If Orthanc is running but the UI is unreachable, check for firewall settings blocking port 8042.
 
 PostgreSQL shows error status in brew services
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

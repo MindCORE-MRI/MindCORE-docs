@@ -25,7 +25,8 @@ Contents
    :caption: How-tos: MRI
 
    how-tos/MRI_scanbuddy
-   how-tos/MRI_start_orthanc.rst
+   how-tos/MRI_start_orthanc
+   how-tos/MRI_orthanc_export
    how-tos/MRI_software_video
    how-tos/MRI_registration
    how-tos/MRI_backup
